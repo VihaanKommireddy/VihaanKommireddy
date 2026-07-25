@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Vihaan
 
-<!--
-**VihaanKommireddy/VihaanKommireddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a rising sophomore, and I spend my time building things and figuring out how they work. I finished learning Python and almost have my certification.
 
-Here are some ideas to get you started:
+**Right now:** finished a research study on verbosity bias in AI judges, which tested
+if small local models score longer answers higher even when the content is the same.
+2,880 judgments across five models on my MacBook: four of the five reward padding,
+one is immune. Paper in progress, mitigation experiments next.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Shipped:** dj-mode, a natural language DJ for Apple Music. I typed every line
+and debugged it myself.
+
+**Learning:** JavaScript, and how real research actually gets done.
