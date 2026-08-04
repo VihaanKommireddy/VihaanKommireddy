@@ -1,14 +1,23 @@
 # Hi, I'm Vihaan
 
-I'm a rising sophomore, and I spend my time building things and figuring out how they work. 
+I'm a rising sophomore in North Carolina. I build things and take them apart to
+figure out how they actually work. I type every line of my own projects — that's
+the whole point.
 
-**Right now:** finished a research study on verbosity bias in AI judges, which tested
-if small local models score longer answers higher even when the content is the same.
-2,880 judgments across five models on my MacBook: four of the five reward padding,
-one is immune. Paper in progress, mitigation experiments next.
+**EscrowScope** — checks whether your mortgage servicer over-collected on your
+escrow account, using the real math from 12 CFR 1024.17. I pulled the regulation,
+worked a full 12-month trial balance out by hand, then wrote the engine and tested
+it against my own hand-derived cases.
+[Live](https://vihaankommireddy.github.io/escrowscope/) · [Code](https://github.com/VihaanKommireddy/escrowscope)
 
-**Shipped:** dj-mode, a natural language DJ for Apple Music. I typed every line
-and debugged it myself.
+**Verbosity bias in LLM judges** — a study on whether small local models score
+longer answers higher when the content is identical. 2,400 judgments across five
+models, all run on my laptop. Four of the five reward padding; one is basically
+immune. Writing it up now, mitigation experiments next.
 
-**Learning:** JavaScript, Python, and how
-real research actually gets done.
+**Agents** — built a tool-calling agent from an empty file to see what's actually
+happening underneath. The model asks for a calculator instead of guessing, my code
+runs it, the model gets a real number back. Turns out the hard part isn't the
+plumbing, it's teaching the model when to stop.
+
+**Right now:** JavaScript, LLM evaluation, and how real research actually gets done.
